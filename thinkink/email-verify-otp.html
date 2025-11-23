@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verify Email</title>
+    <style>
+        /* Base styles */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background-color: #f3f4f6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Responsive styles */
+        @media only screen and (max-width: 600px) {
+            .container-padding {
+                padding-top: 20px !important;
+                padding-bottom: 20px !important;
+            }
+
+            .content-padding {
+                padding: 24px !important;
+            }
+
+            .header-padding {
+                padding: 24px !important;
+            }
+
+            .otp-box {
+                width: 40px !important;
+                height: 48px !important;
+                line-height: 48px !important;
+                font-size: 20px !important;
+            }
+
+            .otp-gap {
+                padding-right: 8px !important;
+            }
+        }
+
+        @media only screen and (max-width: 400px) {
+            .otp-box {
+                width: 36px !important;
+                height: 44px !important;
+                line-height: 44px !important;
+                font-size: 18px !important;
+            }
+
+            .otp-gap {
+                padding-right: 4px !important;
+            }
+
+            .content-padding {
+                padding: 20px !important;
+            }
+        }
+    </style>
+</head>
+
+<body
+    style="margin: 0; padding: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; background-color: #f3f4f6; -webkit-font-smoothing: antialiased;">
+    <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0"
+        style="background-color: #f3f4f6; width: 100%;">
+        <tr>
+            <td align="center" class="container-padding" style="padding: 40px 0;">
+                <table role="presentation" width="600" border="0" cellspacing="0" cellpadding="0"
+                    style="width: 100%; max-width: 600px; background-color: #ffffff; border-radius: 16px; box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); overflow: hidden;">
+                    <!-- Header -->
+                    <tr>
+                        <td class="header-padding"
+                            style="padding: 32px 40px; background-color: #ffffff; border-bottom: 1px solid #f3f4f6;">
+                            <table role="presentation" border="0" cellspacing="0" cellpadding="0" width="100%">
+                                <tr>
+                                    <td align="left" valign="middle" style="width: 48px;">
+                                        <img src="https://sin1.contabostorage.com/ade7e0e176374e7284cb775eb86f6479:assets/images/thinkink/Icon-01.svg"
+                                            alt="ThinkInk Logo" width="40" height="40"
+                                            style="display: block; width: 40px; height: 40px;">
+                                    </td>
+                                    <td align="left" valign="middle" style="padding-left: 12px;">
+                                        <span
+                                            style="font-size: 22px; font-weight: 700; color: #111827; letter-spacing: -0.5px;">ThinkInk</span>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <!-- Content -->
+                    <tr>
+                        <td class="content-padding" style="padding: 40px;">
+                            <h1
+                                style="margin: 0 0 24px; font-size: 24px; font-weight: 700; color: #111827; text-align: left; line-height: 1.2;">
+                                Verify your email address</h1>
+                            <p
+                                style="margin: 0 0 32px; font-size: 16px; line-height: 26px; color: #4b5563; text-align: left;">
+                                Thanks for starting the new ThinkInk account creation process. We want to make sure it's
+                                really you. Please enter the following verification code when prompted.
+                            </p>
+
+                            <!-- OTP Section -->
+                            <table role="presentation" border="0" cellspacing="0" cellpadding="0" width="100%"
+                                style="margin-bottom: 32px;">
+                                <tr>
+                                    <td align="left">
+                                        <table role="presentation" border="0" cellspacing="0" cellpadding="0">
+                                            <tr>
+                                                <td class="otp-gap" style="padding-right: 12px;">
+                                                    <div class="otp-box"
+                                                        style="width: 48px; height: 56px; line-height: 56px; background-color: #f9fafb; border: 1px solid #e5e7eb; border-radius: 12px; text-align: center; font-size: 24px; font-weight: 700; color: #111827; box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);">
+                                                        {{slice .Token 0 1}}</div>
+                                                </td>
+                                                <td class="otp-gap" style="padding-right: 12px;">
+                                                    <div class="otp-box"
+                                                        style="width: 48px; height: 56px; line-height: 56px; background-color: #f9fafb; border: 1px solid #e5e7eb; border-radius: 12px; text-align: center; font-size: 24px; font-weight: 700; color: #111827; box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);">
+                                                        {{slice .Token 1 2}}</div>
+                                                </td>
+                                                <td class="otp-gap" style="padding-right: 12px;">
+                                                    <div class="otp-box"
+                                                        style="width: 48px; height: 56px; line-height: 56px; background-color: #f9fafb; border: 1px solid #e5e7eb; border-radius: 12px; text-align: center; font-size: 24px; font-weight: 700; color: #111827; box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);">
+                                                        {{slice .Token 2 3}}</div>
+                                                </td>
+                                                <td class="otp-gap" style="padding-right: 12px;">
+                                                    <div class="otp-box"
+                                                        style="width: 48px; height: 56px; line-height: 56px; background-color: #f9fafb; border: 1px solid #e5e7eb; border-radius: 12px; text-align: center; font-size: 24px; font-weight: 700; color: #111827; box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);">
+                                                        {{slice .Token 3 4}}</div>
+                                                </td>
+                                                <td class="otp-gap" style="padding-right: 12px;">
+                                                    <div class="otp-box"
+                                                        style="width: 48px; height: 56px; line-height: 56px; background-color: #f9fafb; border: 1px solid #e5e7eb; border-radius: 12px; text-align: center; font-size: 24px; font-weight: 700; color: #111827; box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);">
+                                                        {{slice .Token 4 5}}</div>
+                                                </td>
+                                                <td style="padding-right: 0;">
+                                                    <div class="otp-box"
+                                                        style="width: 48px; height: 56px; line-height: 56px; background-color: #f9fafb; border: 1px solid #e5e7eb; border-radius: 12px; text-align: center; font-size: 24px; font-weight: 700; color: #111827; box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);">
+                                                        {{slice .Token 5 6}}</div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <p
+                                style="margin: 0 0 32px; font-size: 14px; line-height: 22px; color: #6b7280; text-align: left;">
+                                (This code is valid for 10 minutes)
+                            </p>
+
+                            <p style="margin: 0; font-size: 16px; line-height: 24px; color: #4b5563; text-align: left;">
+                                Thanks,<br>
+                                <span style="font-weight: 600; color: #111827;">The ThinkInk Team</span>
+                            </p>
+                        </td>
+                    </tr>
+                    <!-- Footer -->
+                    <tr>
+                        <td class="content-padding"
+                            style="padding: 32px 40px; background-color: #f9fafb; border-top: 1px solid #f3f4f6;">
+                            <p
+                                style="margin: 0 0 12px; font-size: 12px; line-height: 18px; color: #9ca3af; text-align: center;">
+                                You received this email because a request was made for your account. If you didn't make
+                                this request, you can safely ignore this email.
+                            </p>
+                            <p
+                                style="margin: 0; font-size: 12px; line-height: 18px; color: #9ca3af; text-align: center;">
+                                &copy; 2025 ThinkInk. All rights reserved.
+                            </p>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+
+</html>
